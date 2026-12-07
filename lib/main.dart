@@ -351,7 +351,7 @@ class _BinayaHomeShellState extends State<BinayaHomeShell> {
     {'label': 'الأبواب', 'icon': Icons.door_front_door_rounded},
   ];
 
-final List> products = [
+final List<Map<String, dynamic>> products = [
     {
       'title': 'طابوق أحمر مثقب درجة أولى',
       'merchant': 'معمل الخليج',
